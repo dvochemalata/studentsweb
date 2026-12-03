@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html>
+<head>
+<style>
+
+.box {
+    width: 250px;
+    height: 250px;
+    background: rgb(212, 203, 210);
+    animation: colorchange 5s infinite;
+    border-radius: 110px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    margin: 100px auto 0;
+}
+
+@keyframes colorchange {
+
+    30% {
+        background: rgb(175, 178, 240);
+    }
+
+    50% {
+        background-color: rgb(235, 124, 176);
+    }
+
+    75% {
+        background: rgb(234, 166, 48);
+    }
+
+    100% {
+        background: purple;
+    }
+
+}
+
+</style>
+</head>
+
+<body>
+
+    <div class="box">
+        <img src="./Images/Mouse.jpg" width="150" height="150">
+    </div>
+
+</body>
+</html>
